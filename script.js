@@ -1,0 +1,3 @@
+const menu=document.getElementById('menu');const nav=document.getElementById('nav');menu?.addEventListener('click',()=>nav.classList.toggle('open'));
+nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const copy=document.getElementById('copy'),ip=document.getElementById('ip'),toast=document.getElementById('toast');copy?.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(ip.textContent.trim());toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)}catch(e){copy.textContent='COPY: '+ip.textContent}});
