@@ -1,97 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#090d0a" />
-  <meta name="description" content="CATLAROI SMP Season 3 — build your empire, make alliances, and make your mark." />
-  <title>CATLAROI SMP — Season 3</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="Catlaroi SMP home"><span class="brand-mark">C</span><span>CATLAROI<span class="brand-muted"> SMP</span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-    <nav id="nav">
-      <a class="nav-link active" href="#home">Home</a>
-      <a class="nav-link" href="#features">About</a>
-      <a class="nav-link" href="#leaderboard">Leaderboard</a>
-      <a class="nav-link" href="#rules">Rules</a>
-      <a class="nav-link" href="#events">Events</a>
-    </nav>
-    <a class="nav-join" href="#join">Join server <span>↗</span></a>
-  </header>
-
-
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="live-dot"></span> SEASON THREE · NOW PLAYING</div>
-        <h1>MAKE YOUR<br /><span>MARK.</span></h1>
-        <p class="hero-sub">A world built by players. Alliances, rivalries, big builds and stories that are yours to make.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#join">Join the server <span>↗</span></a>
-          <a class="button button-ghost" href="#features">Explore Season 3 <span>↓</span></a>
-        </div>
-        <div class="hero-meta"><span class="meta-icon">✦</span> Your story starts here.</div>
-      </div>
-      <div class="hero-art" aria-label="Minecraft-inspired block landscape artwork">
-        <div class="art-label"><span>WORLD</span><strong>01 / SURVIVAL</strong></div>
-        <div class="sun"></div><div class="mountain m1"></div><div class="mountain m2"></div><div class="mountain m3"></div>
-        <div class="block-tree tree1"><i></i><b></b></div><div class="block-tree tree2"><i></i><b></b></div><div class="block-tree tree3"><i></i><b></b></div>
-        <div class="terrain"></div><div class="terrain-front"></div>
-        <div class="art-bottom"><span>CATLAROI SMP</span><span>S3&nbsp; ◈ &nbsp;SURVIVAL</span></div>
-      </div>
-    </section>
-
-
-    <section class="join-strip" id="join">
-      <div><div class="eyebrow">READY TO PLAY?</div><h2>Jump into Season 3.</h2><p>Copy the IP, add the server and you're in.</p></div>
-      <div class="ip-box"><div><small>SERVER ADDRESS</small><strong id="serverIp">thecatlaroi.smp.live</strong></div><button id="copyIp" class="copy-button">COPY IP <span>▣</span></button></div>
-    </section>
-
-
-    <section class="section info-section" id="features">
-      <div class="section-heading"><div class="eyebrow">THE EXPERIENCE</div><h2>More than just<br />a survival server.</h2><p>Make the world your own. Bring your friends, build something ambitious and see where the season takes you.</p></div>
-      <div class="feature-grid">
-        <article class="feature-card"><div class="feature-num">01</div><div class="feature-icon">⌂</div><h3>Build your legacy</h3><p>Start small, dream big and create builds that make the world feel like yours.</p></article>
-        <article class="feature-card"><div class="feature-num">02</div><div class="feature-icon">⚔</div><h3>Play your way</h3><p>Team up, compete, trade or go solo. Your journey is your own.</p></article>
-        <article class="feature-card"><div class="feature-num">03</div><div class="feature-icon">✦</div><h3>Server events</h3><p>Take part in server events, challenges and competitions throughout the season.</p></article>
-      </div>
-    </section>
-
-
-    <section class="section leaderboard-section" id="leaderboard">
-      <div class="section-heading row-heading"><div><div class="eyebrow">THE COMPETITION</div><h2>Leaderboard</h2></div><span class="coming-pill">LIVE STATS · COMING SOON</span></div>
-      <div class="leaderboard-panel"><div class="leaderboard-head"><span>RANK</span><span>PLAYER</span><span>STATUS</span></div>
-        <div class="leader-row"><span class="rank">01</span><span class="player"><span class="player-avatar">?</span><strong>Player One</strong></span><span class="placeholder-stat">—</span></div>
-        <div class="leader-row"><span class="rank">02</span><span class="player"><span class="player-avatar">?</span><strong>Player Two</strong></span><span class="placeholder-stat">—</span></div>
-        <div class="leader-row"><span class="rank">03</span><span class="player"><span class="player-avatar">?</span><strong>Player Three</strong></span><span class="placeholder-stat">—</span></div>
-        <div class="leader-note">Player rankings will appear here once server stats are connected.</div>
-      </div>
-    </section>
-
-
-    <section class="section rules-section" id="rules">
-      <div class="rules-title"><div class="eyebrow">KEEP IT FAIR</div><h2>Rules of the world.</h2><p>Play hard, keep it fun, and respect the people behind the screens.</p></div>
-      <div class="rules-list">
-        <div class="rule"><span>01</span><div><h3>Respect everyone</h3><p>No harassment, discrimination, threats or targeted abuse.</p></div></div>
-        <div class="rule"><span>02</span><div><h3>No cheating</h3><p>No hacked clients, unfair exploits or prohibited modifications.</p></div></div>
-        <div class="rule"><span>03</span><div><h3>No griefing</h3><p>Don't destroy, steal from or interfere with builds and bases without permission.</p></div></div>
-        <div class="rule"><span>04</span><div><h3>Keep chat appropriate</h3><p>Don't spam, advertise or make chat unpleasant for others.</p></div></div>
-        <div class="rule"><span>05</span><div><h3>Listen to staff</h3><p>Staff decisions and instructions must be respected. Use the proper channels if you disagree.</p></div></div>
-      </div>
-      <p class="rules-disclaimer">This is a starter rules page. Replace or expand it with the server's official rules before launch.</p>
-    </section>
-
-
-    <section class="section events-section" id="events">
-      <div class="event-card"><div class="event-left"><div class="eyebrow">WHAT'S NEXT</div><h2>Make some<br /><span>memories.</span></h2><p>Events, announcements and season updates will be posted here.</p><a href="#join" class="button button-primary">Join the adventure <span>↗</span></a></div><div class="event-art"><div class="event-cube cube-a"></div><div class="event-cube cube-b"></div><div class="event-cube cube-c"></div><div class="event-star">✦</div><span class="event-art-text">S3<br />LOADING<br />YOUR STORY</span></div></div>
-    </section>
-  </main>
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">C</span><span>CATLAROI<span class="brand-muted"> SMP</span></span></a><span class="footer-copy">© CATLAROI SMP · SEASON 3</span><a class="footer-top" href="#home">BACK TO TOP ↑</a></footer>
-  <div class="toast" id="toast">Server IP copied!</div>
-  <script src="script.js"></script>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172318"><meta name="description" content="CATLAROI SMP Season 3 — survival, roleplay, rivalries, events, and a world shaped by players.">
+<title>CATLAROI SMP — Season 3</title><link rel="stylesheet" href="style.css">
+</head><body>
+<div class="depth depth-1"></div><div class="depth depth-2"></div><div class="depth depth-3"></div>
+<header class="nav"><a class="wordmark" href="#top"><span class="mark">C</span> CATLAROI <span class="tag">SMP</span></a><button class="menu" aria-label="Open menu" id="menu">☰</button><nav id="nav"><a href="#world">The world</a><a href="#roleplay">Roleplay</a><a href="#events">Events</a><a href="#rules">Rules</a></nav><a class="nav-cta" href="#join">Join us <span>↗</span></a></header>
+<main id="top">
+<section class="hero wrap"><div class="hero-text"><p class="eyebrow"><i></i> SEASON 3 · YOUR STORY STARTS HERE</p><h1>A WORLD TO<br><span>MAKE YOURS.</span></h1><p class="lead">Not just another survival server. Build a home, create a name, make friends—or rivals—and leave your mark on a world that moves with its players.</p><div class="actions"><a class="btn primary" href="#join">Join CATLAROI <b>↗</b></a><a class="btn secondary" href="#world">Explore the server <b>↓</b></a></div><p class="micro">SURVIVAL · COMMUNITY · ROLEPLAY · EVENTS</p></div>
+<div class="hero-scene"><div class="scene-label"><span>OVERWORLD</span><span>SEASON 03</span></div><div class="moon"></div><div class="mountain back"></div><div class="mountain mid"></div><div class="mountain front"></div><div class="pine p1"><b></b><i></i></div><div class="pine p2"><b></b><i></i></div><div class="pine p3"><b></b><i></i></div><div class="river"></div><div class="grass"></div><div class="scene-caption">A world shaped by its people.</div></div></section>
+<section class="join wrap" id="join"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Find your place.</h2><p>Connect to the server and start writing your own story.</p></div><div class="ip-card"><div><small>SERVER IP</small><strong id="ip">thecatlaroi.smp.live</strong></div><button id="copy">COPY IP ⧉</button></div></section>
+<section class="section wrap" id="world"><div class="section-head"><p class="eyebrow">THE CATLAROI EXPERIENCE</p><h2>Survival is only<br>the <span>beginning.</span></h2><p class="section-desc">There is room to build, explore, trade, compete and carve out a place in the community. What happens next is up to the players.</p></div><div class="cards"><article><span class="number">01 / BUILD</span><div class="symbol">▦</div><h3>Make a home</h3><p>Claim your corner of the world. Build solo, start a town, create a landmark or turn a patch of wilderness into somewhere people want to visit.</p></article><article><span class="number">02 / COMMUNITY</span><div class="symbol">♧</div><h3>Make connections</h3><p>Trade, cooperate, form groups, make alliances and give your builds a purpose. The community is part of the world—not separate from it.</p></article><article><span class="number">03 / COMPETE</span><div class="symbol">⚔</div><h3>Test yourself</h3><p>Server events and competitions bring players together. Take part, back your team, challenge your rivals and earn your place in the season.</p></article></div></section>
+<section class="rp-section" id="roleplay"><div class="wrap rp-grid"><div><p class="eyebrow">PLAY A PART IN THE WORLD</p><h2>Give your world<br><span>a story.</span></h2><p class="section-desc">Roleplay is encouraged. Your character can have ambitions, loyalties, a business, a town, a reputation—or a story that changes as the season unfolds. Keep it player-led, build naturally, and let interactions create the lore.</p><a class="btn secondary" href="https://discord.gg/unsABBctFt" target="_blank" rel="noopener">Meet the community ↗</a></div><div class="rp-panel"><div class="rp-top"><span>PLAYER STORIES</span><span>WORLD IN PROGRESS</span></div><div class="rp-lines"><div><b>01</b><span><strong>Settlements & factions</strong><small>Create a place, gather people, establish your own identity.</small></span></div><div><b>02</b><span><strong>Trading & businesses</strong><small>Turn resources into a shop, service or player-run venture.</small></span></div><div><b>03</b><span><strong>Alliances & rivalries</strong><small>Work together—or let the story take a different direction.</small></span></div><div><b>04</b><span><strong>Player-driven lore</strong><small>Decisions, builds and interactions become part of the world.</small></span></div></div></div></div></section>
+<section class="underground section" id="events"><div class="wrap"><div class="section-head"><p class="eyebrow">COMING UP · EVENT IDEAS</p><h2>Go deeper.<br><span>Play differently.</span></h2><p class="section-desc">The season isn't just about what happens in the overworld. Expect events, challenges and custom games along the way.</p></div><div class="event-grid"><article class="event featured"><span class="event-status">PLANNED EVENT</span><div class="event-icon">▣</div><h3>Battle Box</h3><p>Fast team-based rounds. Fight for control, coordinate with your teammates and outplay the other side in a compact arena.</p><span class="event-foot">TEAMWORK · TACTICS · QUICK ROUNDS</span></article><article class="event"><span class="event-status">EVENT CONCEPT</span><div class="event-icon">◇</div><h3>Competitive challenges</h3><p>Mini-games, survival challenges and tournament-style events designed to put players against one another.</p><span class="event-foot">SKILL · COMPETITION</span></article><article class="event"><span class="event-status">SEASON ACTIVITIES</span><div class="event-icon">⌂</div><h3>World projects</h3><p>Community builds, shared projects and roleplay opportunities that give the server new places and stories.</p><span class="event-foot">CREATIVITY · COMMUNITY</span></article></div><p class="event-note">Event formats and dates may change—announcements will be posted in Discord.</p></div></section>
+<section class="rules section wrap" id="rules"><div class="section-head"><p class="eyebrow">RESPECT THE WORLD</p><h2>Good stories need<br><span>good players.</span></h2><p class="section-desc">Keep the server welcoming and let everyone enjoy their time here.</p></div><div class="rules-list"><div><span>01</span><b>Respect other players</b><p>No harassment or targeted abuse. Treat people fairly.</p></div><div><span>02</span><b>Play fair</b><p>No cheats, hacked clients or unfair exploits.</p></div><div><span>03</span><b>Protect builds</b><p>Don't grief, steal or interfere with builds without permission.</p></div><div><span>04</span><b>Keep roleplay sensible</b><p>Respect boundaries and keep in-game conflict in-game.</p></div><div><span>05</span><b>Follow staff instructions</b><p>Raise concerns through the proper channels rather than disrupting play.</p></div></div></section>
+<section class="social wrap"><p class="eyebrow">OUTSIDE THE SERVER</p><h2>Follow the chaos.</h2><p>Streams, videos, updates and community chat—find The Cat Laroi around the internet.</p><div class="social-links"><a href="https://discord.gg/unsABBctFt" target="_blank" rel="noopener"><small>COMMUNITY</small><b>Discord ↗</b><span>Chat, announcements and server updates</span></a><a href="https://www.youtube.com/@thecatlaroi" target="_blank" rel="noopener"><small>VIDEOS</small><b>YouTube ↗</b><span>Watch videos and highlights</span></a><a href="https://www.twitch.tv/thecatlaroii" target="_blank" rel="noopener"><small>LIVE</small><b>Twitch ↗</b><span>Streams—including Roblox</span></a></div></section>
+</main><footer><a class="wordmark" href="#top"><span class="mark">C</span> CATLAROI <span class="tag">SMP</span></a><span>SEASON THREE · BUILT BY THE COMMUNITY</span><a href="#top">BACK TO SURFACE ↑</a></footer><div class="toast" id="toast">IP copied to clipboard!</div><script src="script.js"></script></body></html>
